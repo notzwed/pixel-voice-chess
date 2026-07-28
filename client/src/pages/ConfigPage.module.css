@@ -1,0 +1,186 @@
+.page {
+  max-width: 940px;
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 20px 0 28px;
+}
+
+.heading > .icon {
+  display: grid;
+  width: 76px;
+  height: 76px;
+  flex: 0 0 76px;
+  place-items: center;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  background: var(--panel);
+  box-shadow: 5px 5px 0 var(--shadow);
+}
+
+.heading span {
+  color: var(--success);
+  font-family: var(--pixel-font);
+  font-size: 0.75rem;
+  font-weight: 900;
+}
+
+.heading h1 {
+  margin: 4px 0;
+  font-size: clamp(1.7rem, 5vw, 3rem);
+}
+
+.heading p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.form {
+  display: grid;
+  gap: 24px;
+  padding: clamp(18px, 4vw, 34px);
+}
+
+.form fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.form legend {
+  margin-bottom: 12px;
+  color: var(--accent);
+  font-family: var(--pixel-font);
+  font-weight: 900;
+}
+
+.segmented {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.segmented button,
+.levelGrid button {
+  min-height: 52px;
+  padding: 10px;
+  border: 2px solid var(--line);
+  color: var(--ink);
+  background: var(--panel-raised);
+  cursor: pointer;
+}
+
+.segmented button[data-active="true"],
+.levelGrid button[data-active="true"] {
+  color: #111725;
+  background: var(--accent);
+  border-color: var(--accent-strong);
+}
+
+.levelGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.levelGrid button {
+  display: grid;
+  min-height: 112px;
+  justify-items: start;
+  text-align: left;
+}
+
+.levelGrid button > span {
+  color: var(--muted);
+  font-family: var(--pixel-font);
+  font-size: 1.2rem;
+}
+
+.levelGrid button[data-active="true"] > span,
+.levelGrid button[data-active="true"] small {
+  color: #303746;
+}
+
+.levelGrid small {
+  color: var(--muted);
+}
+
+.note {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.twoColumns {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.checks {
+  display: grid;
+  gap: 10px;
+}
+
+.checks label {
+  display: flex;
+  min-height: 62px;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 2px solid var(--line);
+  background: var(--bg);
+}
+
+.checks input {
+  width: 24px;
+  height: 24px;
+  accent-color: var(--accent);
+}
+
+.checks span {
+  display: grid;
+  gap: 3px;
+}
+
+.checks small {
+  color: var(--muted);
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 8px;
+}
+
+@media (max-width: 700px) {
+  .levelGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .twoColumns {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 430px) {
+  .heading > .icon {
+    width: 58px;
+    height: 58px;
+    flex-basis: 58px;
+  }
+
+  .segmented,
+  .footer {
+    grid-template-columns: 1fr;
+  }
+
+  .footer {
+    display: grid;
+  }
+}

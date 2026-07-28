@@ -1,0 +1,127 @@
+.centered {
+  display: grid;
+  min-height: 90vh;
+  place-items: center;
+  text-align: center;
+}
+
+.joinCard {
+  width: min(520px, 100%);
+  padding: clamp(22px, 6vw, 42px);
+}
+
+.joinCard > span {
+  color: var(--success);
+  font-family: var(--pixel-font);
+  font-size: 0.75rem;
+}
+
+.joinCard form {
+  display: grid;
+  gap: 14px;
+  margin: 24px 0 14px;
+}
+
+.waiting {
+  display: flex;
+  width: min(920px, calc(100% - 24px));
+  min-height: 68px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 14px auto 0;
+  padding: 10px;
+  border: 2px solid var(--accent);
+  background: var(--panel);
+  box-shadow: 5px 5px 0 var(--shadow);
+}
+
+.waiting > span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+}
+
+.waiting code {
+  max-width: 260px;
+  overflow: hidden;
+  color: var(--muted);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.waiting button {
+  min-height: 40px;
+  padding: 6px 10px;
+  font-size: 0.76rem;
+}
+
+.inviteTools,
+.reactions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 12px 14px;
+  border-top: 2px solid var(--line);
+}
+
+.inviteTools button,
+.reactions button {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  background: var(--panel-raised);
+  font-size: 0.72rem;
+  cursor: pointer;
+}
+
+.drawOffer {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 6px;
+  padding: 12px;
+  border-top: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent);
+  background: #332d26;
+}
+
+.drawOffer button {
+  min-height: 36px;
+  border: 1px solid var(--accent);
+  color: var(--ink);
+  background: var(--panel);
+  cursor: pointer;
+}
+
+.reaction {
+  position: fixed;
+  z-index: 30;
+  bottom: 24px;
+  left: 50%;
+  padding: 14px 18px;
+  border: 2px solid var(--success);
+  color: #0e211e;
+  background: var(--success);
+  box-shadow: 5px 5px 0 var(--shadow);
+  font-family: var(--pixel-font);
+  font-weight: 900;
+  translate: -50% 0;
+  animation: pixel-pop var(--motion-fast) steps(3, end);
+}
+
+@media (max-width: 820px) {
+  .waiting {
+    flex-wrap: wrap;
+  }
+
+  .waiting code {
+    width: 100%;
+    max-width: none;
+    text-align: center;
+  }
+}

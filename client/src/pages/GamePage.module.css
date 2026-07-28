@@ -1,0 +1,163 @@
+.gameHeader {
+  display: grid;
+  width: min(1180px, calc(100% - 24px));
+  min-height: 64px;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 12px;
+  margin: 0 auto;
+  border-bottom: 2px solid var(--line);
+}
+
+.brand {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  background: var(--panel);
+  font-family: var(--pixel-font);
+  font-size: 0.66rem;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.gameHeader > div {
+  display: grid;
+}
+
+.gameHeader > div span {
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+
+.layout {
+  display: grid;
+  width: min(1180px, calc(100% - 24px));
+  grid-template-columns: minmax(0, 760px) minmax(300px, 390px);
+  align-items: start;
+  justify-content: center;
+  gap: 22px;
+  margin: 20px auto 50px;
+}
+
+.boardColumn {
+  display: grid;
+  justify-items: center;
+}
+
+.boardStatus {
+  display: flex;
+  width: min(72vh, 690px, 100%);
+  min-height: 36px;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.boardStatus span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.boardStatus i {
+  width: 8px;
+  height: 8px;
+  background: var(--accent);
+  animation: thinking var(--motion-slow) steps(3, end) infinite;
+}
+
+.error {
+  width: min(72vh, 690px, 100%);
+  margin: 2px 0;
+  padding: 8px 10px;
+  border-left: 3px solid var(--danger);
+  color: var(--danger);
+  background: var(--panel);
+  font-size: 0.8rem;
+}
+
+.sidebar {
+  position: sticky;
+  top: 12px;
+  overflow: hidden;
+}
+
+.collapse {
+  width: 100%;
+  min-height: 40px;
+  border: 0;
+  border-top: 2px solid var(--line);
+  color: var(--info);
+  background: var(--panel-raised);
+  cursor: pointer;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 14px;
+  border-top: 2px solid var(--line);
+}
+
+.actions button {
+  min-width: 0;
+  padding-inline: 8px;
+  font-size: 0.78rem;
+}
+
+.positionTools {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  padding: 0 14px 14px;
+}
+
+.positionTools button {
+  border: 0;
+  color: var(--muted);
+  background: transparent;
+  font-size: 0.72rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+@keyframes thinking {
+  50% {
+    translate: 8px 0;
+  }
+}
+
+@media (max-width: 980px) {
+  .layout {
+    grid-template-columns: minmax(0, 720px);
+  }
+
+  .sidebar {
+    position: static;
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .gameHeader {
+    width: calc(100% - 16px);
+  }
+
+  .layout {
+    width: calc(100% - 12px);
+    gap: 10px;
+    margin-top: 8px;
+  }
+
+  .actions {
+    position: sticky;
+    z-index: 15;
+    bottom: 0;
+    background: var(--panel);
+  }
+}

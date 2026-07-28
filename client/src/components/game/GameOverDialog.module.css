@@ -1,0 +1,50 @@
+.backdrop {
+  position: fixed;
+  z-index: 90;
+  inset: 0;
+  display: grid;
+  padding: 18px;
+  place-items: center;
+  background: rgb(3 6 13 / 82%);
+}
+
+.dialog {
+  width: min(590px, 100%);
+  padding: clamp(22px, 5vw, 42px);
+  text-align: center;
+  animation: pixel-pop var(--motion-fast) steps(3, end);
+}
+
+.dialog > span {
+  color: var(--accent);
+  font-family: var(--pixel-font);
+  font-size: 0.75rem;
+  font-weight: 900;
+}
+
+.dialog h2 {
+  margin: 14px 0 8px;
+  font-size: clamp(1.8rem, 7vw, 3.3rem);
+}
+
+.dialog > p {
+  color: var(--muted);
+}
+
+.export,
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.export button {
+  min-height: 40px;
+  font-size: 0.78rem;
+}
+
+.actions {
+  margin-top: 12px;
+}

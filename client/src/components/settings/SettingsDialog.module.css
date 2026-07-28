@@ -1,0 +1,109 @@
+.backdrop {
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  display: grid;
+  overflow: auto;
+  padding: 24px;
+  place-items: center;
+  background: rgb(3 6 13 / 82%);
+}
+
+.dialog {
+  width: min(760px, 100%);
+  max-height: calc(100vh - 48px);
+  overflow: auto;
+  padding: 22px;
+  animation: pixel-pop var(--motion-fast) steps(3, end);
+}
+
+.dialog header,
+.dialog header > div,
+.dialog footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.dialog header > div {
+  justify-content: flex-start;
+}
+
+.dialog h2 {
+  margin: 0;
+}
+
+.dialog header button {
+  min-width: 48px;
+  padding: 0;
+  font-size: 1.7rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin: 22px 0;
+}
+
+.switches,
+.sound {
+  display: grid;
+  gap: 12px;
+  margin: 16px 0;
+  padding: 16px;
+  border: 2px solid var(--line);
+}
+
+.switches legend,
+.sound legend {
+  padding: 0 8px;
+  color: var(--accent);
+  font-family: var(--pixel-font);
+  font-weight: 800;
+}
+
+.switches label,
+.sound label {
+  display: flex;
+  min-height: 36px;
+  align-items: center;
+  gap: 10px;
+}
+
+.switches input[type="checkbox"],
+.sound input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  accent-color: var(--accent);
+}
+
+.sound label > span {
+  width: 160px;
+}
+
+.sound input[type="range"] {
+  flex: 1;
+  accent-color: var(--accent);
+}
+
+.dialog footer {
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+@media (max-width: 620px) {
+  .backdrop {
+    padding: 10px;
+  }
+
+  .dialog {
+    max-height: calc(100vh - 20px);
+    padding: 16px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

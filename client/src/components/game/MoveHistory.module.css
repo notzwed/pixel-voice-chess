@@ -1,0 +1,70 @@
+.panel {
+  min-height: 180px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 16px 10px;
+  border-bottom: 2px solid var(--line);
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.header button,
+.row button {
+  border: 0;
+  color: var(--muted);
+  background: transparent;
+  cursor: pointer;
+}
+
+.header button {
+  color: var(--info);
+  font-size: 0.78rem;
+}
+
+.scroll {
+  max-height: 280px;
+  overflow: auto;
+  padding: 10px;
+}
+
+.row {
+  display: grid;
+  min-height: 36px;
+  grid-template-columns: 34px 1fr 1fr;
+  align-items: center;
+  gap: 5px;
+}
+
+.row > span:first-child {
+  color: var(--muted);
+  font-family: var(--pixel-font);
+  font-size: 0.78rem;
+}
+
+.row button {
+  min-height: 32px;
+  padding: 4px 8px;
+  border-radius: 2px;
+  color: var(--ink);
+  text-align: left;
+  font-weight: 700;
+}
+
+.row button:hover,
+.row button[data-active="true"] {
+  color: #101726;
+  background: var(--accent);
+}
+
+.empty {
+  color: var(--muted);
+  text-align: center;
+}

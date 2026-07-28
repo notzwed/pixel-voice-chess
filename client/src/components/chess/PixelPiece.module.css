@@ -1,0 +1,38 @@
+.piece {
+  display: block;
+  width: 86%;
+  height: 86%;
+  overflow: visible;
+  filter: drop-shadow(2px 3px 0 rgb(4 8 15 / 48%));
+  pointer-events: none;
+}
+
+.piece[data-color="white"] {
+  --piece-main: #f2ead4;
+  --piece-outline: #514f59;
+  --piece-cut: #b9ad96;
+  --piece-eye: #293142;
+}
+
+.piece[data-color="black"] {
+  --piece-main: #31384b;
+  --piece-outline: #111726;
+  --piece-cut: #687089;
+  --piece-eye: #efc673;
+}
+
+.outline {
+  fill: var(--piece-outline);
+}
+
+.body {
+  fill: var(--piece-main);
+}
+
+.cut {
+  fill: var(--piece-cut);
+}
+
+.eye {
+  fill: var(--piece-eye);
+}

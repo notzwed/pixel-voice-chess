@@ -1,0 +1,55 @@
+.backdrop {
+  position: fixed;
+  z-index: 80;
+  inset: 0;
+  display: grid;
+  padding: 20px;
+  place-items: center;
+  background: rgb(4 7 14 / 78%);
+}
+
+.dialog {
+  width: min(520px, 100%);
+  padding: 24px;
+  text-align: center;
+  animation: pixel-pop var(--motion-fast) steps(3, end);
+}
+
+.options {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.option {
+  display: grid;
+  min-height: 100px;
+  padding: 8px;
+  place-items: center;
+  gap: 4px;
+  border: 2px solid var(--line);
+  color: var(--ink);
+  background: var(--panel-raised);
+  cursor: pointer;
+}
+
+.option:hover {
+  border-color: var(--accent);
+}
+
+.option svg {
+  width: 64px;
+  height: 64px;
+}
+
+.option span {
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+@media (max-width: 500px) {
+  .options {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+.env
+*.log
+.DS_Store
+client/public/stockfish/*
+!client/public/stockfish/.gitkeep
+*.tsbuildinfo

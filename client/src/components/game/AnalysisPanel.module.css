@@ -1,0 +1,125 @@
+.panel {
+  border-top: 2px solid var(--line);
+}
+
+.panel > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+}
+
+.panel > header > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.panel h2 {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.panel > header > span {
+  color: var(--muted);
+  font-family: var(--pixel-font);
+  font-size: 0.7rem;
+}
+
+.eval {
+  display: grid;
+  grid-template-columns: 55px 1fr;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px 12px;
+}
+
+.eval strong {
+  font-family: var(--pixel-font);
+}
+
+.bar {
+  height: 14px;
+  overflow: hidden;
+  border: 2px solid var(--line);
+  background: #293045;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: #e9e3d1;
+  transition: width var(--motion-normal) steps(5, end);
+}
+
+.lines {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 10px 14px 10px 42px;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.lines li {
+  padding-left: 4px;
+}
+
+.lines span {
+  display: inline-block;
+  min-width: 50px;
+  color: var(--accent);
+  font-family: var(--pixel-font);
+  font-size: 0.75rem;
+}
+
+.lines code {
+  color: var(--muted);
+  font-size: 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+.explanation {
+  padding: 14px;
+  border-top: 2px solid var(--line);
+  background: var(--bg);
+}
+
+.explanation > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.explanation > div span {
+  padding: 3px 6px;
+  border: 1px solid var(--line);
+  color: var(--success);
+  font-family: var(--pixel-font);
+  font-size: 0.66rem;
+  text-transform: uppercase;
+}
+
+.explanation p,
+.explanation li {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.explanation ul {
+  padding-left: 20px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 12px 14px 14px;
+}
+
+.actions button {
+  min-height: 40px;
+  padding: 7px 10px;
+  font-size: 0.75rem;
+}
